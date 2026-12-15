@@ -1,0 +1,50 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://vettura.staticgrove.net/"
+
+[[mods]]
+modId="vetturadlc"
+version="1.2.1"
+displayName="VetturaDLC（遥控方向盘 + 操作复刻 + 第一人称隐藏手）"
+authors="Antaurora Addons / doubao"
+displayTest="IGNORE_ALL_VERSION"
+description='''
+把三个 Vettura 附属合成为一个 mod：遥控方向盘、操作复刻、第一人称隐藏手。
+All three Vettura addons merged into one mod: remote wheel, op-replay, first-person hand hide.
+
+- 遥控方向盘 / Remote Wheel：手持「遥控方向盘」右键车辆绑定，再右键空气开机，64 格内远程驾驶，A/D 变方向盘。
+- 操作复刻 / Op Replay：F8 录制整车逐刻状态，服务端回放，驾驶位空着也能自己开；F9 片段列表，F7 中止。
+- 第一人称隐藏手 / FP Hide：坐进 Vettura 车内不再绘制第一人称手臂与手持物（仅客户端）。
+
+物品栏：遥控方向盘与复刻驾驶放在同一个独立分页「Vettura DLC」（vetturadlc:main），不再混进原版分页。
+Creative tab: both items share one dedicated page "Vettura DLC" (vetturadlc:main); vanilla tabs untouched.
+'''
+
+[[dependencies.vetturadlc]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.vetturadlc]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.vetturadlc]]
+    modId="vettura"
+    mandatory=true
+    versionRange="[1.2.8,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.vetturadlc]]
+    modId="punchy"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"

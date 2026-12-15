@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.doubao.vetturafphide.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "vetturafphide.refmap.json",
+  "client": [
+    "GameRendererMixin",
+    "ItemInHandRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

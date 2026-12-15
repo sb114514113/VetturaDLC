@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "vettura_remote:item/remote_wheel"
+  }
+}

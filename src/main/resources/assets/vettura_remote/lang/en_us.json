@@ -1,0 +1,20 @@
+{
+  "item.vettura_remote.remote_wheel": "Remote Steering Wheel",
+  "key.categories.vettura_remote": "Vettura Remote Wheel",
+  "key.vettura_remote.handbrake": "Remote handbrake",
+  "message.vettura_remote.not_linked": "Not linked yet - right click a vehicle first",
+  "message.vettura_remote.on": "Remote on: A/D steer, W/S pedals, N handbrake, R/C shift",
+  "message.vettura_remote.off": "Remote off",
+  "message.vettura_remote.linked": "Remote linked to %s",
+  "message.vettura_remote.out_of_range": "Too far from the vehicle",
+  "tooltip.vettura_remote.linked": "Linked",
+  "tooltip.vettura_remote.unlinked": "Not linked",
+  "tooltip.vettura_remote.power_on": "Powered on",
+  "tooltip.vettura_remote.power_off": "Powered off",
+  "tooltip.vettura_remote.hint_link": "Right click a vehicle to link",
+  "tooltip.vettura_remote.hint_toggle": "Right click the air to switch on",
+  "tooltip.vettura_remote.hint_keys": "A/D steer - W/S pedals - N handbrake - R/C shift",
+  "hud.vettura_remote.active": "REMOTE",
+  "hud.vettura_remote.gear": "Gear %s",
+  "hud.vettura_remote.handbrake": "BRAKE"
+}

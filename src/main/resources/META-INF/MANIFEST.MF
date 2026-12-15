@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: vetturadlc
+Specification-Vendor: antaurora
+Specification-Version: 1
+Implementation-Title: VetturaDLC
+Implementation-Version: 1.2.1
+Implementation-Vendor: antaurora / doubao
+MixinConfigs: vettura_remote.mixins.json,vettura_opreplay.mixins.json,vetturafphide.mixins.json
+
